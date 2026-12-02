@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Backend
+backend/.env
+backend/uploads/*
+backend/vendor/
+backend/composer.lock
+
+# Frontend
+gasoline-station-app/node_modules/
+gasoline-station-app/dist/
+gasoline-station-app/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Database
+*.sql.bak
+backup/
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.npm
+npm-debug.log
+
+# Sensitive files
+*.key
+*.pem
+credentials.json
+secrets.json
