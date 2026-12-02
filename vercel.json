@@ -1,7 +1,8 @@
 {
   "version": 2,
-  "buildCommand": "cd gasoline-station-app && npm run build",
-  "outputDirectory": "gasoline-station-app/dist",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "root": "gasoline-station-app",
   "rewrites": [
     {
       "source": "/(.*)",
